@@ -11,7 +11,7 @@ namespace PrismLauncherRPC
     {
         static void Main(string[] args)
         {
-            var client = new DiscordRpcClient("1577003154845859903");
+            var client = new DiscordRpcClient("YOUR_CLIENT_ID");
 
             client.Initialize();
 
