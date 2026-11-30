@@ -69,6 +69,6 @@ A custom Discord Rich Presence for Prism Launcher.
 
 ## Copyright
 
-Copyright (c) 2026 Reyxz All rights reserved.
+Copyright (©️) 2026 Reyxz All rights reserved.
 
 
