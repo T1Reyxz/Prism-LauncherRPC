@@ -25,6 +25,7 @@ Shows your Prism Launcher activity on Discord with:
 - Prism Launcher
 
 ## Setup
+`Before you do this, you need to create an Application here: [Discord Developer Portal](https://discord.com/developers/applications/)`
 
 1. Clone the repository:
 
