@@ -32,9 +32,9 @@ Shows your Prism Launcher activity on Discord with:
 git clone https://github.com/YourUsername/PrismLauncherRPC.git
 ```
 
-2. Open the project in Visual Studio.
+2. Open the project in Visual Studio Community.
 
-3. Restore NuGet packages.
+3. Restore NuGet packages and Install "Discord Rich Presence" by lachee.
 
 4. Build the project.
 
