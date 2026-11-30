@@ -1,0 +1,13 @@
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\PrismLauncherRPC.exe.config
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\PrismLauncherRPC.exe
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\PrismLauncherRPC.pdb
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\DiscordRPC.dll
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\Newtonsoft.Json.dll
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\DiscordRPC.pdb
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\DiscordRPC.xml
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\bin\Release\Newtonsoft.Json.xml
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\obj\Release\PrismLauncherRPC.csproj.AssemblyReference.cache
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\obj\Release\PrismLauncherRPC.csproj.CoreCompileInputs.cache
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\obj\Release\PrismLau.5E203163.Up2Date
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\obj\Release\PrismLauncherRPC.exe
+C:\Users\Acer\AppData\Roaming\PrismLauncher\DiscordRPC\main\PrismLauncherRPC\obj\Release\PrismLauncherRPC.pdb
